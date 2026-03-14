@@ -1,0 +1,64 @@
+<!-- in front end you are going to data  information from users using input fileds , dropdown and we are going to wrap that conent inside form tag
+this form is going to carry action attribute which helps to send data to backend  and method attribute
+which defines  get ,post,put or del
+"input filed"
+   to take a value from the user we use "type"
+    "type":text,number,radio,checkbox,date,file,email,password,button,reset,submit
+"place holder"
+which provides basic information like what type of data we are going to store in a input filed 
+"name"
+which gives a uniqueness to be used in the backend 
+"required"
+which makes as mandatory -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="https://www.google.com" method="">
+        <p>
+            <input 
+               type="text"
+               placeholder="Enter your Name"
+               name="name"/>
+        </p>
+        <p>
+            <input 
+                type="password" placeholder="Enter password"
+                name="Pasword"/>
+
+        </p>
+        <p>
+            <input type="radio" id="gmale" name="gender" value="male"/>
+            <label for ="gmale">Male</label>
+            <input type="radio" id="gFemale" name="gender" value="Female"/>
+            <label for ="gFemale">Female</label>
+
+        </p>
+        <p>
+            <input type="checkbox" value="10th"/>10th
+            <input type="checkbox" value="inter"/>inter
+            <input type="checkbox" value="diploma"/>diploma
+            <input type="checkbox" value="Btech"/>Btech
+
+        </p>
+        <p>
+            <select>
+                <option value="">Select your city</option>
+                <option value="Hyderabad" >Hyderabad</option>
+                <option value="Vijayawada">Vijayawada</option>
+                <option value="Vizag">Vizag</option>
+            </select>
+        </p>
+        <p>
+            <label fro="">Date of birth</label>
+            <input type="date"/>
+
+        </p>
+
+        <button>Submit</button>
+    </form></body>
+</html>
